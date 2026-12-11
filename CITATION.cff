@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Cats versus Dogs Image Classification with MobileNetV2 Transfer Learning"
+abstract: "A MobileNetV2 network pretrained on ImageNet is trained and fine-tuned to classify cat and dog images from the Asirra dataset."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/cats-vs-dogs-mobilenetv2-transfer-learning"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - deep-learning
+  - transfer-learning
+  - image-classification
+  - tensorflow
